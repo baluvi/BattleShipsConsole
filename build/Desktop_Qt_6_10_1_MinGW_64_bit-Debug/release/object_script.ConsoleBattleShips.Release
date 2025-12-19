@@ -1,0 +1,13 @@
+release/main.o
+release/game.o
+release/player.o
+release/board.o
+release/ship.o
+release/aiplayer.o
+release/gamesettings.o
+release/shipfactory.o
+release/moc_game.o
+release/moc_player.o
+release/moc_board.o
+release/moc_ship.o
+release/moc_aiplayer.o

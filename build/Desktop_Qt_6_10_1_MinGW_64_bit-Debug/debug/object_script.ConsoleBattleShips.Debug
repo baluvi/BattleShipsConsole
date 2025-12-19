@@ -1,0 +1,13 @@
+debug/main.o
+debug/game.o
+debug/player.o
+debug/board.o
+debug/ship.o
+debug/aiplayer.o
+debug/gamesettings.o
+debug/shipfactory.o
+debug/moc_game.o
+debug/moc_player.o
+debug/moc_board.o
+debug/moc_ship.o
+debug/moc_aiplayer.o
